@@ -32,6 +32,16 @@ export default function HomeScreen({loading, error, onPlay}: Props) {
         {loading ? 'Heading to the trailhead…' : 'Play'}
       </button>
 
+      <ul>
+        <li>Data sources: eBird API & Wikimedia Commons</li>
+        <li>
+          See something wrong?{' '}
+          <a href="mailto:jake@jakeworth.com?subject=Birdwalk%20feedback">
+            Send me an email
+          </a>
+        </li>
+      </ul>
+
       {error && (
         <p className="error" role="alert">
           {error}
