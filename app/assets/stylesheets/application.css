@@ -105,13 +105,31 @@ button:disabled {
 
 .lede {
   max-width: 30rem;
-  margin: 0 auto 2rem;
+  margin: 0 auto 1rem;
   color: var(--muted);
   font-size: 1.125rem;
 }
 
 .todaysDate {
+  margin: 0 0 1.5rem;
   color: var(--muted);
+  font-size: 0.875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.home-notes {
+  max-width: 28rem;
+  margin: 2.5rem auto 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.home-notes li + li {
+  margin-top: 0.15rem;
 }
 
 .location {

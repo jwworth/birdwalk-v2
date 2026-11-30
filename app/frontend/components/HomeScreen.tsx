@@ -32,7 +32,7 @@ export default function HomeScreen({loading, error, onPlay}: Props) {
         {loading ? 'Heading to the trailhead…' : 'Play'}
       </button>
 
-      <ul>
+      <ul className="home-notes">
         <li>Data sources: eBird API & Wikimedia Commons</li>
         <li>
           See something wrong?{' '}
