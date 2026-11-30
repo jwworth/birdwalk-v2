@@ -110,6 +110,10 @@ button:disabled {
   font-size: 1.125rem;
 }
 
+.todaysDate {
+  color: var(--muted);
+}
+
 .location {
   margin: 0;
   color: var(--forest);

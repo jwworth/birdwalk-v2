@@ -5,6 +5,11 @@ type Props = {
 };
 
 export default function HomeScreen({loading, error, onPlay}: Props) {
+  const displayDate = new Date().toLocaleDateString('en-US', {
+    dateStyle: 'full',
+    timeZone: 'America/New_York',
+  });
+
   return (
     <section className="screen home">
       <h1>BirdWalk</h1>
@@ -15,6 +20,8 @@ export default function HomeScreen({loading, error, onPlay}: Props) {
         Each day, visit one location with five bird sightings. Identify each
         one, learn, and share with friends.
       </p>
+
+      <p className="todaysDate">{displayDate}</p>
 
       <button
         type="button"
