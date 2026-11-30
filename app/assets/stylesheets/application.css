@@ -31,14 +31,18 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
   line-height: 1.5;
 }
 
 h1,
 h2,
 .location {
-  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
 }
 
 main {
@@ -91,6 +95,12 @@ button:disabled {
   color: var(--forest);
   font-size: 3rem;
   letter-spacing: 0.02em;
+}
+
+.slogan {
+  font-style: italic;
+  color: var(--muted);
+  font-size: 1.125rem;
 }
 
 .lede {
@@ -247,7 +257,7 @@ main:has(> .results) {
 
 .score-number {
   color: var(--ink);
-  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
   font-size: 1.75rem;
   font-weight: bold;
 }
