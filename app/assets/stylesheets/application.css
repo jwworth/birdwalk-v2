@@ -202,6 +202,13 @@ button:disabled {
   display: block;
 }
 
+.photo-credit summary {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
 .prompt {
   margin: 1.25rem 0 0.75rem;
   font-size: 1.25rem;

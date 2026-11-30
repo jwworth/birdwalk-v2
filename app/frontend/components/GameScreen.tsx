@@ -25,7 +25,12 @@ export default function GameScreen({ challenge, round, answeredCount, onAnswer }
         </ol>
       </header>
 
-      <BirdPhoto key={round.id} photo={round.photo} alt={`Bird ${answeredCount + 1} of ${total} to identify`} />
+      <BirdPhoto
+        key={round.id}
+        photo={round.photo}
+        alt={`Bird ${answeredCount + 1} of ${total} to identify`}
+        hideCredit
+      />
 
       <h2 className="prompt">Which bird is this?</h2>
       <div className="choices">
