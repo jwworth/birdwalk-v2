@@ -1,0 +1,62 @@
+[
+  {
+    "speciesCode": "rufhum",
+    "comName": "Rufous Hummingbird",
+    "sciName": "Selasphorus rufus",
+    "locId": "L75109420",
+    "locName": "3060 White Sands Ct, Holloman Air Force Base US-NM 32.83187, -106.08553",
+    "obsDt": "2026-08-08 07:15",
+    "howMany": 1,
+    "lat": 32.83187,
+    "lng": -106.085532,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": true,
+    "subId": "S381145636"
+  },
+  {
+    "speciesCode": "saypho",
+    "comName": "Say's Phoebe",
+    "sciName": "Sayornis saya",
+    "locId": "L75109420",
+    "locName": "3060 White Sands Ct, Holloman Air Force Base US-NM 32.83187, -106.08553",
+    "obsDt": "2026-08-07 06:34",
+    "howMany": 1,
+    "lat": 32.83187,
+    "lng": -106.085532,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": true,
+    "subId": "S380774707"
+  },
+  {
+    "speciesCode": "rethaw",
+    "comName": "Red-tailed Hawk",
+    "sciName": "Buteo jamaicensis",
+    "locId": "L75134227",
+    "locName": "US-70 E, Alamogordo US-NM 32.76384, -106.18377",
+    "obsDt": "2026-08-06 15:44",
+    "howMany": 1,
+    "lat": 32.763837,
+    "lng": -106.183772,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": true,
+    "subId": "S380613424"
+  },
+  {
+    "speciesCode": "lesgol",
+    "comName": "Lesser Goldfinch",
+    "sciName": "Spinus psaltria",
+    "locId": "L75109420",
+    "locName": "3060 White Sands Ct, Holloman Air Force Base US-NM 32.83187, -106.08553",
+    "obsDt": "2026-08-06 07:05",
+    "howMany": 1,
+    "lat": 32.83187,
+    "lng": -106.085532,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": true,
+    "subId": "S380476055"
+  }
+]

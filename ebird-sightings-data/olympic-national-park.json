@@ -1,0 +1,47 @@
+[
+  {
+    "speciesCode": "gryjay",
+    "comName": "Canada Jay",
+    "sciName": "Perisoreus canadensis",
+    "locId": "L75271483",
+    "locName": "Olympic National Park",
+    "obsDt": "2026-08-08 20:35",
+    "howMany": 1,
+    "lat": 47.79922,
+    "lng": -123.703221,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": true,
+    "subId": "S381388049"
+  },
+  {
+    "speciesCode": "brdowl",
+    "comName": "Barred Owl",
+    "sciName": "Strix varia",
+    "locId": "L75401520",
+    "locName": "Hoh River Trail, Forks, Washington, US (47.877, -123.765)",
+    "obsDt": "2026-08-08 20:01",
+    "howMany": 1,
+    "lat": 47.8770506,
+    "lng": -123.7652094,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": true,
+    "subId": "S382130621"
+  },
+  {
+    "speciesCode": "soogro1",
+    "comName": "Sooty Grouse",
+    "sciName": "Dendragapus fuliginosus",
+    "locId": "L75271483",
+    "locName": "Olympic National Park",
+    "obsDt": "2026-08-08 18:50",
+    "howMany": 3,
+    "lat": 47.79922,
+    "lng": -123.703221,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": true,
+    "subId": "S381376437"
+  }
+]

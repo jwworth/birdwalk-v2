@@ -1,0 +1,62 @@
+[
+  {
+    "speciesCode": "whtswi",
+    "comName": "White-throated Swift",
+    "sciName": "Aeronautes saxatalis",
+    "locId": "L5848079",
+    "locName": "Canyon de Chelly NM--Spider Rock Overlook",
+    "obsDt": "2026-08-10 17:44",
+    "howMany": 3,
+    "lat": 36.1037894,
+    "lng": -109.3568909,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": false,
+    "subId": "S382119172"
+  },
+  {
+    "speciesCode": "comrav",
+    "comName": "Common Raven",
+    "sciName": "Corvus corax",
+    "locId": "L5848079",
+    "locName": "Canyon de Chelly NM--Spider Rock Overlook",
+    "obsDt": "2026-08-10 17:44",
+    "howMany": 2,
+    "lat": 36.1037894,
+    "lng": -109.3568909,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": false,
+    "subId": "S382119172"
+  },
+  {
+    "speciesCode": "mouchi",
+    "comName": "Mountain Chickadee",
+    "sciName": "Poecile gambeli",
+    "locId": "L5848079",
+    "locName": "Canyon de Chelly NM--Spider Rock Overlook",
+    "obsDt": "2026-08-10 17:44",
+    "howMany": 1,
+    "lat": 36.1037894,
+    "lng": -109.3568909,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": false,
+    "subId": "S382119172"
+  },
+  {
+    "speciesCode": "buggna",
+    "comName": "Blue-gray Gnatcatcher",
+    "sciName": "Polioptila caerulea",
+    "locId": "L5848079",
+    "locName": "Canyon de Chelly NM--Spider Rock Overlook",
+    "obsDt": "2026-08-10 17:44",
+    "howMany": 1,
+    "lat": 36.1037894,
+    "lng": -109.3568909,
+    "obsValid": true,
+    "obsReviewed": false,
+    "locationPrivate": false,
+    "subId": "S382119172"
+  }
+]
