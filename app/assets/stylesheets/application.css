@@ -477,10 +477,66 @@ main:has(> .results) {
   }
 }
 
+.leaf-shower {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.leaf {
+  position: absolute;
+  top: -1.5rem;
+  left: var(--x);
+  width: var(--size);
+  height: var(--size);
+  border-radius: 0 100%;
+  background: var(--color);
+  opacity: 0;
+  animation: leaf-fall var(--duration) ease-in-out var(--delay) both;
+}
+
+@keyframes leaf-fall {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  25% {
+    transform: translate(var(--sway), 25vh) rotate(calc(var(--spin) * 0.25));
+  }
+
+  50% {
+    transform: translate(calc(var(--sway) * -1), 50vh) rotate(calc(var(--spin) * 0.5));
+  }
+
+  65% {
+    opacity: 1;
+  }
+
+  75% {
+    transform: translate(var(--sway), 75vh) rotate(calc(var(--spin) * 0.75));
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(0, 100vh) rotate(var(--spin));
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .result-dots .correct,
   .result-dots .incorrect {
     animation: none;
+  }
+
+  .leaf-shower {
+    display: none;
   }
 }
 
