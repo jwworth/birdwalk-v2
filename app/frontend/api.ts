@@ -28,6 +28,7 @@ export type Challenge = {
   id: number
   date: string
   location: Location
+  season: string | null
   rounds: Round[]
 }
 

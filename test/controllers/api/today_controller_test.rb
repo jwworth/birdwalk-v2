@@ -5,7 +5,7 @@ class Api::TodayControllerTest < ActionDispatch::IntegrationTest
     @challenge = challenges(:acadia)
   end
 
-  test "returns today's challenge with its location, date, and five ordered rounds" do
+  test "returns today's challenge with its location, season, date, and five ordered rounds" do
     travel_to Time.utc(2026, 11, 25, 17) do
       get api_today_path
     end
@@ -15,6 +15,7 @@ class Api::TodayControllerTest < ActionDispatch::IntegrationTest
     assert_equal @challenge.id, json["id"]
     assert_equal "2026-11-25", json["date"]
     assert_equal({ "name" => "Acadia National Park", "state" => "Maine" }, json["location"])
+    assert_equal "Summer 2026", json["season"]
     assert_equal [ 1, 2, 3, 4, 5 ], json["rounds"].map { |round| round["position"] }
     assert_equal (1..5).map { |position| rounds(:"acadia_round_#{position}").id }, json["rounds"].map { |round| round["id"] }
   end

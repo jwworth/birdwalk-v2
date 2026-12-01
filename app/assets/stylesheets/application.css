@@ -31,14 +31,18 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
   line-height: 1.5;
 }
 
 h1,
 h2,
 .location {
-  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
 }
 
 main {
@@ -93,11 +97,39 @@ button:disabled {
   letter-spacing: 0.02em;
 }
 
-.lede {
-  max-width: 30rem;
-  margin: 0 auto 2rem;
+.slogan {
+  font-style: italic;
   color: var(--muted);
   font-size: 1.125rem;
+}
+
+.lede {
+  max-width: 30rem;
+  margin: 0 auto 1rem;
+  color: var(--muted);
+  font-size: 1.125rem;
+}
+
+.todaysDate {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.home-notes {
+  max-width: 28rem;
+  margin: 2.5rem auto 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.home-notes li + li {
+  margin-top: 0.15rem;
 }
 
 .location {
@@ -108,6 +140,13 @@ button:disabled {
 
 .game-header {
   margin-bottom: 1rem;
+}
+
+.season {
+  margin: 0;
+  color: var(--muted);
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-style: italic;
 }
 
 .progress-label {
@@ -168,6 +207,13 @@ button:disabled {
 
 .attribution-notes {
   display: block;
+}
+
+.photo-credit summary {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  cursor: pointer;
 }
 
 .prompt {
@@ -247,7 +293,7 @@ main:has(> .results) {
 
 .score-number {
   color: var(--ink);
-  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
   font-size: 1.75rem;
   font-weight: bold;
 }

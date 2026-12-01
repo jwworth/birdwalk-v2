@@ -17,6 +17,7 @@ export default function GameScreen({ challenge, round, answeredCount, onAnswer }
         <p className="location">
           {challenge.location.name}, {challenge.location.state}
         </p>
+        {challenge.season && <p className="season">{challenge.season}</p>}
         <p className="progress-label">Bird {answeredCount + 1} of {total}</p>
         <ol className="progress" aria-hidden="true">
           {challenge.rounds.map((r, index) => (
@@ -25,7 +26,12 @@ export default function GameScreen({ challenge, round, answeredCount, onAnswer }
         </ol>
       </header>
 
-      <BirdPhoto key={round.id} photo={round.photo} alt={`Bird ${answeredCount + 1} of ${total} to identify`} />
+      <BirdPhoto
+        key={round.id}
+        photo={round.photo}
+        alt={`Bird ${answeredCount + 1} of ${total} to identify`}
+        hideCredit
+      />
 
       <h2 className="prompt">Which bird is this?</h2>
       <div className="choices">

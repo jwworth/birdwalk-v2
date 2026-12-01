@@ -84,6 +84,7 @@ class Admin::ChallengesControllerTest < ActionDispatch::IntegrationTest
     assert_response :success
     assert_select "fieldset.round", 5
     assert_select "select[name='challenge[rounds_attributes][0][correct_bird_id]'] option[selected]", "Blue Jay"
+    assert_select "input[name='challenge[season]'][value='Summer 2026']"
   end
 
   test "updates a round's birds" do
@@ -99,6 +100,13 @@ class Admin::ChallengesControllerTest < ActionDispatch::IntegrationTest
 
     assert_redirected_to admin_challenges_path
     assert_equal birds(:cedar_waxwing), round.reload.correct_bird
+  end
+
+  test "updates the season" do
+    patch admin_challenge_path(@challenge), headers: @auth, params: { challenge: { season: "Fall 2007" } }
+
+    assert_redirected_to admin_challenges_path
+    assert_equal "Fall 2007", @challenge.reload.season
   end
 
   test "deletes a challenge and its rounds" do
