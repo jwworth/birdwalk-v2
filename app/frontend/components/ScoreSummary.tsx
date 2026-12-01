@@ -38,7 +38,10 @@ export default function ScoreSummary({ score, shareText }: { score: ScoreResult;
           <li key={round.id} className={step > index ? (round.correct ? 'correct' : 'incorrect') : 'pending'} />
         ))}
       </ol>
-      <ShareButton text={shareText} />
+      <div className="score-actions">
+        <ShareButton text={shareText} />
+        <a href="/" className="play-again">Play again</a>
+      </div>
       {celebrating && <LeafShower onDone={finishCelebration} />}
     </header>
   )

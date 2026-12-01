@@ -540,6 +540,18 @@ main:has(> .results) {
   }
 }
 
+.score-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.play-again {
+  font-size: 0.875rem;
+  line-height: 1.25;
+}
+
 .share {
   display: contents;
 }
