@@ -36,7 +36,7 @@ export default function HomeScreen({loading, error, onPlay}: Props) {
         <li>Data sources: eBird API & Wikimedia Commons</li>
         <li>
           See something wrong?{' '}
-          <a href="mailto:jake@jakeworth.com?subject=Birdwalk%20feedback">
+          <a href="mailto:jake@jakeworth.com?subject=BirdWalk%20feedback">
             Send me an email
           </a>
         </li>
