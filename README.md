@@ -1,6 +1,9 @@
 # BirdWalk
 
-A daily bird-identification game. See `PRODUCT.md` for requirements.
+> Explore a national park. Identify five birds. A daily game for curious
+> birders.
+
+See `PRODUCT.md` for requirements.
 
 Rails serves the JSON API and admin; React (TypeScript, built with Vite via
 `vite_rails`) powers the public game in `app/frontend`.

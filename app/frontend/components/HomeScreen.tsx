@@ -15,8 +15,8 @@ export default function HomeScreen({loading, error, onPlay}: Props) {
       <h1>BirdWalk</h1>
 
       <p className="lede">
-        Each day, visit one location with five bird sightings. Identify each
-        one, learn, and share with friends.
+        Explore a national park. Identify five birds. A daily game for curious
+        birders.
       </p>
 
       <p className="todaysDate">{displayDate}</p>
