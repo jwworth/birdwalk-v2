@@ -20,6 +20,11 @@
   </div>
 
   <div class="field">
+    <%= form.label :season %>
+    <%= form.text_field :season, placeholder: "Summer 2026" %>
+  </div>
+
+  <div class="field">
     <%= form.label :rotation_position %>
     <%= form.number_field :rotation_position, min: 1, step: 1, required: true %>
   </div>

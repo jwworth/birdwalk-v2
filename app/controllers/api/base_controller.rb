@@ -18,6 +18,7 @@ module Api
       {
         id: challenge.id,
         location: location_json(challenge.location),
+        season: challenge.season,
         rounds: challenge.rounds.map { |round| round_json(round) }
       }
     end

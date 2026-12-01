@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_25_181442) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_01_001057) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -57,6 +57,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_25_181442) do
     t.integer "rotation_position", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "season"
     t.index ["location_id"], name: "index_challenges_on_location_id", unique: true
     t.index ["rotation_position"], name: "index_challenges_on_rotation_position", unique: true
     t.check_constraint "rotation_position > 0", name: "challenges_rotation_position_positive"

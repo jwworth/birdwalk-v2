@@ -55,6 +55,7 @@ module Admin
     def challenge_params
       params.expect(challenge: [
         :location_id,
+        :season,
         :rotation_position,
         rounds_attributes: [ [ :id, :position, *Round::BIRD_COLUMNS ] ]
       ])
