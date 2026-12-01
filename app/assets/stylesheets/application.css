@@ -291,6 +291,10 @@ main:has(> .results) {
   color: var(--muted);
 }
 
+.score.concealed {
+  visibility: hidden;
+}
+
 .score-number {
   color: var(--ink);
   font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
@@ -312,12 +316,42 @@ main:has(> .results) {
   border-radius: 50%;
 }
 
+.result-dots .pending {
+  background: var(--line);
+}
+
+.result-dots .correct,
+.result-dots .incorrect {
+  animation: dot-reveal 250ms ease-out;
+}
+
 .result-dots .correct {
   background: var(--correct);
 }
 
 .result-dots .incorrect {
   background: var(--incorrect);
+}
+
+@keyframes dot-reveal {
+  0% {
+    transform: scale(0.6);
+  }
+
+  60% {
+    transform: scale(1.15);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .result-dots .correct,
+  .result-dots .incorrect {
+    animation: none;
+  }
 }
 
 .share {
