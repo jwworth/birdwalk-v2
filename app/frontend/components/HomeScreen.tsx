@@ -14,8 +14,6 @@ export default function HomeScreen({loading, error, onPlay}: Props) {
     <section className="screen home">
       <h1>BirdWalk</h1>
 
-      <p className="slogan">"Let's go on a birdwalk!"</p>
-
       <p className="lede">
         Each day, visit one location with five bird sightings. Identify each
         one, learn, and share with friends.
@@ -33,11 +31,10 @@ export default function HomeScreen({loading, error, onPlay}: Props) {
       </button>
 
       <ul className="home-notes">
-        <li>Data sources: eBird API & Wikimedia Commons</li>
+        <li>eBird API · Wikimedia Commons</li>
         <li>
-          See something wrong?{' '}
           <a href="mailto:jake@jakeworth.com?subject=BirdWalk%20feedback">
-            Send me an email
+            Feedback
           </a>
         </li>
       </ul>
