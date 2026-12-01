@@ -1,6 +1,6 @@
-# Birdwalk Product
+# BirdWalk Product
 
-Birdwalk is a game that presents a birding identification challenge to users.
+BirdWalk is a game that presents a birding identification challenge to users.
 Once per day, a new challenge drops that is based on a real world location, such
 as Acadia National Park. We'll show the park's state as well so the customer has
 more context if they aren't familiar with the park by name alone. We'll also

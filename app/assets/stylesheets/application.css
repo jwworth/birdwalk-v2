@@ -97,12 +97,6 @@ button:disabled {
   letter-spacing: 0.02em;
 }
 
-.slogan {
-  font-style: italic;
-  color: var(--muted);
-  font-size: 1.125rem;
-}
-
 .lede {
   max-width: 30rem;
   margin: 0 auto 1rem;
