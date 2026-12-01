@@ -512,7 +512,8 @@ main:has(> .results) {
   }
 
   50% {
-    transform: translate(calc(var(--sway) * -1), 50vh) rotate(calc(var(--spin) * 0.5));
+    transform: translate(calc(var(--sway) * -1), 50vh)
+      rotate(calc(var(--spin) * 0.5));
   }
 
   65% {
@@ -538,6 +539,11 @@ main:has(> .results) {
   .leaf-shower {
     display: none;
   }
+}
+
+.play-again {
+  font-size: 0.875rem;
+  line-height: 1.25;
 }
 
 .share {
