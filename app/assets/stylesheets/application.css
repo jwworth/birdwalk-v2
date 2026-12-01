@@ -242,6 +242,136 @@ button:disabled {
   background: #f0f3e8;
 }
 
+.choices button:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.choices button.selected {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--card);
+}
+
+.choices.answered button:not(.selected) {
+  opacity: 0.4;
+  transition: opacity 200ms ease;
+}
+
+.game.leaving {
+  animation: game-leave 300ms ease-in 250ms forwards;
+}
+
+@keyframes game-leave {
+  to {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+.completion {
+  padding-top: 18vh;
+  animation: completion-enter 400ms ease-out both;
+}
+
+.completion h1 {
+  margin: 0 0 0.5rem;
+  color: var(--forest);
+  font-size: 2.5rem;
+  letter-spacing: 0.02em;
+}
+
+.completion-tagline {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  font-size: 1.125rem;
+  font-style: italic;
+}
+
+.completion-location {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.completion-wait {
+  margin: 2rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 600ms ease,
+    visibility 600ms;
+}
+
+.completion-wait.shown {
+  opacity: 1;
+  visibility: visible;
+}
+
+.feather {
+  display: block;
+  width: 3.5rem;
+  height: 5.25rem;
+  margin: 0 auto 1.25rem;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.feather path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: feather-draw 900ms ease-in-out forwards;
+}
+
+.feather .quill {
+  stroke: var(--forest);
+}
+
+.feather .vane,
+.feather .barb {
+  stroke: var(--moss);
+}
+
+.feather .barb {
+  animation-delay: 350ms;
+}
+
+@keyframes completion-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes feather-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game.leaving,
+  .completion,
+  .feather path {
+    animation: none;
+  }
+
+  .feather path {
+    stroke-dashoffset: 0;
+  }
+
+  .choices.answered button:not(.selected),
+  .completion-wait {
+    transition: none;
+  }
+}
+
 .scoring {
   padding-top: 18vh;
 }

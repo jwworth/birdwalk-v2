@@ -5,14 +5,17 @@ type Props = {
   challenge: Challenge
   round: Round
   answeredCount: number
+  finalChoiceId?: number
   onAnswer: (roundId: number, birdId: number) => void
 }
 
-export default function GameScreen({ challenge, round, answeredCount, onAnswer }: Props) {
+export default function GameScreen({ challenge, round, answeredCount, finalChoiceId, onAnswer }: Props) {
   const total = challenge.rounds.length
+  const finished = finalChoiceId !== undefined
+  const doneCount = finished ? answeredCount + 1 : answeredCount
 
   return (
-    <section className="screen game">
+    <section className={finished ? 'screen game leaving' : 'screen game'}>
       <header className="game-header">
         <p className="location">
           {challenge.location.name}, {challenge.location.state}
@@ -21,7 +24,7 @@ export default function GameScreen({ challenge, round, answeredCount, onAnswer }
         <p className="progress-label">Bird {answeredCount + 1} of {total}</p>
         <ol className="progress" aria-hidden="true">
           {challenge.rounds.map((r, index) => (
-            <li key={r.id} className={index < answeredCount ? 'done' : index === answeredCount ? 'current' : ''} />
+            <li key={r.id} className={index < doneCount ? 'done' : index === doneCount ? 'current' : ''} />
           ))}
         </ol>
       </header>
@@ -34,9 +37,15 @@ export default function GameScreen({ challenge, round, answeredCount, onAnswer }
       />
 
       <h2 className="prompt">Which bird is this?</h2>
-      <div className="choices">
+      <div className={finished ? 'choices answered' : 'choices'}>
         {round.choices.map((choice) => (
-          <button key={`${round.id}-${choice.id}`} type="button" onClick={() => onAnswer(round.id, choice.id)}>
+          <button
+            key={`${round.id}-${choice.id}`}
+            type="button"
+            className={choice.id === finalChoiceId ? 'selected' : undefined}
+            disabled={finished}
+            onClick={() => onAnswer(round.id, choice.id)}
+          >
             {choice.common_name}
           </button>
         ))}

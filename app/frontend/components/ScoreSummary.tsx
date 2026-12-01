@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { ScoreResult } from '../api'
+import { prefersReducedMotion } from '../motion'
 import ShareButton from './ShareButton'
 
 const REVEAL_INTERVAL_MS = 300
@@ -34,8 +35,4 @@ export default function ScoreSummary({ score, shareText }: { score: ScoreResult;
       <ShareButton text={shareText} />
     </header>
   )
-}
-
-function prefersReducedMotion() {
-  return window.matchMedia('(prefers-reduced-motion: reduce)').matches
 }
